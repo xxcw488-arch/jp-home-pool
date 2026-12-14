@@ -1,8 +1,5 @@
-# Japan strict-clean residential VPN Gate pool (5-8 nodes).
-# IPQuery risk_score=0, all risk flags false, residential PTR required.
-# Auto-generated; public volunteer nodes rotate often.
 proxies:
-- name: JP-vpn969396333-2784
+- name: JP-153.189.177.188
   type: openvpn
   server: 153.189.177.188
   port: 1623
@@ -164,7 +161,7 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-vpn781255925-850c
+- name: JP-153.203.178.246
   type: openvpn
   server: 153.203.178.246
   port: 1674
@@ -326,7 +323,7 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-vpn347689862-351d
+- name: JP-219.121.130.73
   type: openvpn
   server: 219.121.130.73
   port: 1888
@@ -488,7 +485,7 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-vpn213335463-fbd0
+- name: JP-111.111.20.245
   type: openvpn
   server: 111.111.20.245
   port: 1601
@@ -650,7 +647,7 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-vpn344602886-d34a
+- name: JP-113.153.88.108
   type: openvpn
   server: 113.153.88.108
   port: 1566

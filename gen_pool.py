@@ -239,10 +239,8 @@ def to_proxy(row):
         if cipher not in data_ciphers or any(c not in ALLOWED_CIPHERS for c in data_ciphers):
             return None, "unsupported_data_ciphers"
 
-    host = row["HostName"].strip()
-    digest = hashlib.md5(ip.encode()).hexdigest()[:4]
     return {
-        "name": f"JP-{host}-{digest}",
+        "name": f"JP-{ip}",
         "type": "openvpn",
         "server": ip,
         "port": port,
