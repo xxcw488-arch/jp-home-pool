@@ -1,8 +1,11 @@
+# Japan strict-clean residential VPN Gate pool (5-8 nodes).
+# IPQuery risk_score=0, all risk flags false, residential PTR required.
+# Auto-generated; public volunteer nodes rotate often.
 proxies:
-- name: JP-153.189.177.188
+- name: JP-125.9.221.85
   type: openvpn
-  server: 153.189.177.188
-  port: 1623
+  server: 125.9.221.85
+  port: 1871
   proto: tcp
   udp: false
   username: vpn
@@ -161,10 +164,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-153.203.178.246
+- name: JP-59.129.182.187
   type: openvpn
-  server: 153.203.178.246
-  port: 1674
+  server: 59.129.182.187
+  port: 1830
   proto: tcp
   udp: false
   username: vpn
@@ -323,10 +326,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-219.121.130.73
+- name: JP-60.236.15.92
   type: openvpn
-  server: 219.121.130.73
-  port: 1888
+  server: 60.236.15.92
+  port: 1629
   proto: tcp
   udp: false
   username: vpn
@@ -485,10 +488,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-111.111.20.245
+- name: JP-153.161.199.152
   type: openvpn
-  server: 111.111.20.245
-  port: 1601
+  server: 153.161.199.152
+  port: 1729
   proto: tcp
   udp: false
   username: vpn
@@ -647,10 +650,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-113.153.88.108
+- name: JP-175.135.210.151
   type: openvpn
-  server: 113.153.88.108
-  port: 1566
+  server: 175.135.210.151
+  port: 1869
   proto: tcp
   udp: false
   username: vpn
