@@ -2,10 +2,10 @@
 # IPQuery risk_score=0, all risk flags false, residential PTR required.
 # Auto-generated; public volunteer nodes rotate often.
 proxies:
-- name: JP-211.10.52.110
+- name: JP-125.4.163.4
   type: openvpn
-  server: 211.10.52.110
-  port: 1729
+  server: 125.4.163.4
+  port: 1315
   proto: tcp
   udp: false
   username: vpn
@@ -164,10 +164,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-114.16.232.218
+- name: JP-210.132.160.7
   type: openvpn
-  server: 114.16.232.218
-  port: 1563
+  server: 210.132.160.7
+  port: 1201
   proto: tcp
   udp: false
   username: vpn
@@ -326,10 +326,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-223.133.172.21
+- name: JP-59.129.18.62
   type: openvpn
-  server: 223.133.172.21
-  port: 1735
+  server: 59.129.18.62
+  port: 1691
   proto: tcp
   udp: false
   username: vpn
@@ -488,10 +488,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-106.153.16.152
+- name: JP-111.96.156.52
   type: openvpn
-  server: 106.153.16.152
-  port: 1764
+  server: 111.96.156.52
+  port: 1336
   proto: tcp
   udp: false
   username: vpn
@@ -650,10 +650,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-125.14.144.70
+- name: JP-59.142.40.235
   type: openvpn
-  server: 125.14.144.70
-  port: 995
+  server: 59.142.40.235
+  port: 1724
   proto: tcp
   udp: false
   username: vpn
