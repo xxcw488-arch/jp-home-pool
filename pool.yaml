@@ -2,10 +2,10 @@
 # IPQuery risk_score=0, all risk flags false, residential PTR required.
 # Auto-generated; public volunteer nodes rotate often.
 proxies:
-- name: JP-60.86.178.76
+- name: JP-27.138.128.11
   type: openvpn
-  server: 60.86.178.76
-  port: 1752
+  server: 27.138.128.11
+  port: 1683
   proto: tcp
   udp: false
   username: vpn
@@ -164,10 +164,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-133.202.239.16
+- name: JP-60.114.227.48
   type: openvpn
-  server: 133.202.239.16
-  port: 1258
+  server: 60.114.227.48
+  port: 995
   proto: tcp
   udp: false
   username: vpn
@@ -326,10 +326,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-182.164.248.110
+- name: JP-119.240.8.178
   type: openvpn
-  server: 182.164.248.110
-  port: 1470
+  server: 119.240.8.178
+  port: 1533
   proto: tcp
   udp: false
   username: vpn
@@ -488,10 +488,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-220.146.157.52
+- name: JP-60.90.239.52
   type: openvpn
-  server: 220.146.157.52
-  port: 1281
+  server: 60.90.239.52
+  port: 1513
   proto: tcp
   udp: false
   username: vpn
@@ -650,10 +650,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-114.182.70.143
+- name: JP-183.176.251.121
   type: openvpn
-  server: 114.182.70.143
-  port: 1411
+  server: 183.176.251.121
+  port: 1448
   proto: tcp
   udp: false
   username: vpn
@@ -812,10 +812,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-60.134.20.213
+- name: JP-150.249.190.2
   type: openvpn
-  server: 60.134.20.213
-  port: 1329
+  server: 150.249.190.2
+  port: 1430
   proto: tcp
   udp: false
   username: vpn
@@ -974,10 +974,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-42.148.209.16
+- name: JP-59.135.22.43
   type: openvpn
-  server: 42.148.209.16
-  port: 1390
+  server: 59.135.22.43
+  port: 1268
   proto: tcp
   udp: false
   username: vpn
@@ -1136,10 +1136,10 @@ proxies:
 
     -----END RSA PRIVATE KEY-----'
   dialer-proxy: 前置
-- name: JP-121.113.49.35
+- name: JP-124.209.182.165
   type: openvpn
-  server: 121.113.49.35
-  port: 1411
+  server: 124.209.182.165
+  port: 1628
   proto: tcp
   udp: false
   username: vpn
